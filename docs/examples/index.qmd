@@ -71,3 +71,22 @@ Learn the basics of NumPy arrays, including creation, operations, and statistica
 
 Follow the [Contributing Guide](../guide/contributing.qmd) to add your own example notebook to this collection!
 :::
+
+
+
+markdown
+::: {.g-col-12 .g-col-md-6}
+::: {.card}
+![xDAWN Tutorial for ERPs](_assets/xDAWN_thumbnail.png){.card-img-top}
+
+::: {.card-body}
+### [Tutorial xDAWN for ERPs](Tutorial_xDAWN_for_ERPs.ipynb.ipynb)
+
+In this notebook, we will give a brief tutorial about how to use the xDAWN algorithm in an event-related-potential (ERP) paradigm.
+
+**Topics**: xDAWN, ERP, BCI
+
+**Author**: Group 2 of aBCI course 2026
+:::
+:::
+:::
